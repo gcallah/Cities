@@ -1,4 +1,4 @@
-# Cities
+# Cities, Culture and Economy
 
 Material for my course on cities: *Cities, Culture and Economy* ("What Is a City?").
 
