@@ -805,7 +805,8 @@ Learning Economics and Social Theory from Jane Jacobs</cite></a> (Palgrave Macmi
                    "How cities arise, why they flourish, and what happens when planners try "
                    "to design them from above: from the polis to Le Corbusier, Hayek and "
                    "Jane Jacobs.",
-                   f'A course by <a href="{HOME_URL}">{esc(AUTHOR)}</a>')),
+                   f'A course by <a href="{HOME_URL}">{esc(AUTHOR)}</a>, '
+                   'based on a syllabus developed by Sandy Ikeda.')),
         encoding="utf-8")
 
 
