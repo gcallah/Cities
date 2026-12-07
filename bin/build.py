@@ -228,6 +228,7 @@ def page(title, body, root="", body_class="", hero=None, path=""):
 </div>
 <footer class="site-footer">
   <p>{FOOTER}</p>
+  <p class="related">Related: <a href="https://gcallah.github.io/Rationalism/">Studies on Rationalism</a></p>
   <p class="credit">{BACKDROP_CREDIT}</p>
 </footer>
 </body>
